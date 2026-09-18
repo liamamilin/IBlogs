@@ -6,3 +6,8 @@ freeze: true
 
 # Enable banner style title blocks
 title-block-banner: true
+
+# Add a floating "back to home" button to every post
+format:
+  html:
+    include-before-body: ../_back-home.html
