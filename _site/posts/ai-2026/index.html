@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 AI 终局：同时重排三张表</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght,ROND,wdth@1..1000,0..100,25..151&family=Google+Sans+Code:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+<style>
+:root {
+ color-scheme: light dark;
+ --ff-sans: "Google Sans Flex", "Google Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Roboto, sans-serif;
+ --surface: #faf9f9;
+ --surface-bright: #ffffff;
+ --surface-dim: #f2f0f0;
+ --on-surface: #000000;
+ --on-surface-variant: rgba(0, 0, 0, 0.56);
+ --on-surface-low: rgba(0, 0, 0, 0.08);
+ --stroke: rgba(0, 0, 0, 0.12);
+ --accent: #3186ff;
+ --warning: #7a5200;
+ --warning-bg: #f8f5ec;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+ color-scheme: dark; --surface: #0f0f0f; --surface-bright: #1a1a1a; --surface-dim: #171717;
+ --on-surface: #e6e6e6; --on-surface-variant: rgba(255,255,255,0.58); --on-surface-low: rgba(255,255,255,0.12); --stroke: rgba(255,255,255,0.14);
+ --accent: #9dd2ff; --warning: #d9b566; --warning-bg: #221f18;
+} }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: clip; }
+body {
+ margin: 0; background: var(--surface); color: var(--on-surface);
+ font: 400 17px/29px var(--ff-sans); -webkit-font-smoothing: antialiased;
+}
+main {
+ width: 100%; max-width: 680px; margin-inline: auto; padding: 64px 20px 64px;
+ display: flex; flex-direction: column; gap: 28px;
+}
+@media (min-width: 560px) {
+ main { padding: 72px 24px 72px; }
+}
+h1 { font-size: 28px; line-height: 36px; font-weight: 350; margin: 0 0 8px; text-wrap: balance; }
+.meta { font-size: 14px; line-height: 20px; color: var(--on-surface-variant); margin: 0; }
+.home { display: inline-block; margin-bottom: 20px; color: var(--on-surface-variant); font-size: 14px; text-decoration: none; }
+.home:hover, .home:focus-visible { text-decoration: underline; }
+.chapter {
+ background: var(--surface-bright); border-radius: 28px; padding: 24px 22px;
+ display: flex; flex-direction: column; gap: 14px;
+}
+.chapter-head {
+ display: flex; align-items: baseline; gap: 10px; padding-bottom: 10px;
+ border-bottom: 1px solid var(--on-surface-low);
+}
+.ch-num {
+ font-size: 13px; font-weight: 540; color: var(--on-surface-variant);
+ font-variant-numeric: tabular-nums; flex-shrink: 0;
+}
+.chapter-head h2 {
+ font-size: 19px; line-height: 26px; font-weight: 450; margin: 0;
+}
+.chapter p {
+ margin: 0; font-size: 17px; line-height: 30px; color: var(--on-surface);
+}
+.audit {
+ background: var(--warning-bg); border-radius: 24px; padding: 20px 22px;
+ font-size: 14px; line-height: 22px; color: var(--on-surface);
+}
+.audit h2 {
+ font-size: 15px; line-height: 22px; font-weight: 540; color: var(--warning);
+ margin: 0 0 10px;
+}
+.audit ul { margin: 0; padding-left: 18px; }
+.audit li { margin: 0 0 6px; color: var(--on-surface-variant); }
+.audit li strong { color: var(--on-surface); font-weight: 540; }
+.audit li:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="home" href="../../">← 返回博客首页</a>
+    <h1>2026 AI 终局：同时重排三张表</h1>
+    <p class="meta">Lin · 2026 年 12 月 29 日</p>
+  </header>
+
+  <section class="chapter" id="ch01">
+    <div class="chapter-head">
+      <span class="ch-num">01</span>
+      <h2>当执行和记忆变得廉价</h2>
+    </div>
+    <p>2026 年的 AI，已经彻底走出了在聊天框里比谁更聪明的青春期。当执行和记忆变得彻底廉价，它正在同时重排三张表：公司的入口表，组织的协作表，还有我们大脑里的知识表。</p>
+    <p>先看一个冰冷锚点。BenchLM 在 2026 年 9 月统计 166 个模型，输入中位价跌到每百万词元零点九五美元，三年跌超九成。智力变成水电价，靠信息稀缺和执行昂贵活着的旧秩序，都会同时松动。</p>
+  </section>
+
+  <section class="chapter" id="ch02">
+    <div class="chapter-head">
+      <span class="ch-num">02</span>
+      <h2>入口表：谁能收过路费，谁来兜底？</h2>
+    </div>
+    <p>先看公司的入口表。当用户把任务交给 AI，谁还能从这笔交易里赚钱？</p>
+    <p>我的判断是，八成的中间层互联网公司会慢死。先说清楚口径，这里的“八成”是我的结构性判断，不是哪家机构的普查统计数。</p>
+    <p>过去二十年，它们赚两笔税：打开 App 看广告的界面税，以及比价填表的信息摩擦税。现在零点击搜索和 Agent 直接绕开了它们。</p>
+    <p>Chartbeat 2026 年 3 月显示，小站两年引流跌六成。76 家美股在 2026 年报警示 AI 搜索风险，三年前仅 6 家。2026 年 2 月软件板块单日蒸发约三千亿美元，一年约两万亿。IDC 预计 2028 年七成厂商告别纯席位制。</p>
+    <p>剩下两成死不了，靠独占履约、物理与关系网络、合规牌照和系统级账本。Stack Overflow 提问跌九成九，却靠卖数据与企业库首盈。纽约时报 2026 年 12 月签下谷歌付费授权。卖过路费的慢死，握着水源的重新拿回议价权。</p>
+    <p>再看模型厂商。纯靠“模型强百分之三”，赢不了终局。</p>
+    <p>开源权重把地板价钉死了，纯卖接口赚差价很快就会见顶。真正吃肉的人，握住的是无摩擦分发、身份与钱包授权、可回滚的履约权限，以及出事之后的担责兜底。2026 年的协议战已经把牌摊开了：UCP 管发现和购物车，FIDO 托管的 AP2 管用户授权，万事达卡也给 Agent 接上了身份校验。反倒是聊天内直接买单，OpenAI 在 2026 年 3 月就悄悄关停了转化惨淡的 Instant Checkout。</p>
+    <p>企业买单更现实。微软、谷歌、OpenAI 和 Anthropic，都只对付费版且未修改、未关过滤的输出提供有条件版权赔付。加航之前的判例也早就定调：公司要为自家聊天机器人的幻觉承诺全责赔付。终局赢家，从来不是考分最高的模型，而是敢在合同里签字兜底的那个人。</p>
+  </section>
+
+  <section class="chapter" id="ch03">
+    <div class="chapter-head">
+      <span class="ch-num">03</span>
+      <h2>AI 从聊天框走向后台</h2>
+    </div>
+    <p>当 AI 能替人办事，用户还需要一直守着聊天框吗？我的判断是，聊天框范式已经到头了，AI 正在进入多范式并存、全面后台化的新阶段。</p>
+    <p>公道地说，聊天框远没有死。Graphite 追踪到，ChatGPT 的月访问量在横盘七个月之后，2026 年 9 月又反弹了近两成，达到创纪录的 613.5 亿次。</p>
+    <p>但它不再垄断全部增量。StatCounter 数据显示，ChatGPT 的全球网页引流份额在 2026 年 4 月跌到了 76.85% 的历史低点，而一年前还是 84% 以上。真正狂飙的都在幕后：MCP 官方工具包月下载在 2026 年底突破了 7 亿次，即便扣掉自动化重复拉取的虚高，ChatGPT 内部的工具调用量在前八个月也暴增了 98 倍。</p>
+    <p>整个行业已经裂变出四条并行轨道：延迟压到一秒以内的实时语音与画布；按结果交付的异步后台 Agent；大模型做概率规划、确定性代码做执行的状态机混合架构；以及跑在本地芯片上、守住隐私的端侧小模型。最好的 AI 体验，是你越来越看不见那个输入框。</p>
+  </section>
+
+  <section class="chapter" id="ch04">
+    <div class="chapter-head">
+      <span class="ch-num">04</span>
+      <h2>协作表：谁来接手协调和验收？</h2>
+    </div>
+    <p>现在翻开第二张表，组织的协作表。很多人没意识到，公司内部的协作结构，和外面那些失去入口税的中间层平台，其实是完全同构的。</p>
+    <p>需求、设计、开发、测试之间的格式搬运、周报汇总和进度传话，本质上都是协调税。BCG 在 2026 年调研了 1330 名高管：AI 领先企业的营收增速是落后者的 2.4 倍，预计到 2030 年总人力缩减一成到一成半，而且冲击集中在中层和一线领导层。盖洛普的数据也对上了：管理者的平均直属下属数，已经从 2013 年的 8.2 人涨到了 2025 年的 12.1 人。</p>
+    <p>但这里必须泼一盆冷水：下一轮洗牌最先倒下的，不是没用 AI 的公司，而是把 AI 当外挂、却不重排流程的公司。</p>
+    <p>Gartner 在 2025 年 6 月就预测，超过四成的 Agentic 项目会在 2027 年底前因为成本失控、价值不清或风控缺失被取消。微软 2026 年底的调研也显示，真正处于个人和组织双向就绪区的人，只占 19%。</p>
+    <p>只发账号不改验收链路，换来的不是提效，而是 AI 垃圾通胀。Klarna 高调裁掉客服后，因为体验下滑不得不公开回聘人类。GitClear 记录到 AI 编码伴随测试上升的同时，代码翻修率飙升了 9 倍。Proofpoint 在 2026 年 12 月还发现，带着明显 AI 痕迹的钓鱼邮件，点击率只有均值的一半不到。</p>
+    <p>更要警惕假扁平化。很多公司只是把总监改叫小组长，裁掉中层却没让 Agent 接管验收与信息汇总，结果把协调重担全压在少数骨干身上。那是改名游戏，18 个月就会把核心人才榨干。未来的组织只有一个形状：极少数定目标、卡验收、敢担责的人，加上一群异步后台 Agent。</p>
+  </section>
+
+  <section class="chapter" id="ch05">
+    <div class="chapter-head">
+      <span class="ch-num">05</span>
+      <h2>知识表：标签与防退化护栏</h2>
+    </div>
+    <p>最后是第三张表，也是最容易被忽视的一张表：我们大脑里的知识表。</p>
+    <p>人类存知识的方式换了三代。前数字时代，检索极慢，大脑得把事实细节和公式背下来。搜索时代，大脑存的是关键词和信息源地图，知道去哪查就行。到了大模型时代，连展开细节和生成格式都免费了，大脑真正该存的只剩两样东西：高分辨率索引标签，知道世界有哪些概念、边界和坑；外加一套认知动作库，知道何时拆解、何时证伪、何时反推或跨领域迁移。</p>
+    <p>但把细节卸载出去，代价已经开始显形。这里看三组公开研究，同时把它们的边界交待清楚。</p>
+    <p>第一组来自斯坦福数字经济实验室，2026 年 8 月基于 ADP 数百万在职记录的更新报告。他们发现，22 到 25 岁身处高 AI 暴露岗位的年轻人，就业水平比同龄低暴露岗位低了 19%，而资深群体没有这个缺口。作者强调这是早期描述性指标，不是因果定论，但初级阶梯变窄已是真实信号。</p>
+    <p>第二组看认知科学。微软和卡内基梅隆在 CHI 2025 调研了 319 位知识工作者：对 AI 越信任，自报投入的批判性思维就越少，真正的高手把精力转向了交叉核验。MIT 媒体实验室在 2025 年 6 月用四个月脑电图提出“认知债务”，但研究人员自己公开反对媒体用“变蠢”或“脑损伤”这种夸张标题党，这项研究样本很小，也只局限在高校写作场景。</p>
+    <p>第三组来自临床。《柳叶刀·胃肠病学和肝病学》在 2025 年 10 月发表了波兰四家医院的观察研究。医生长期习惯 AI 辅助后，脱手做普通肠镜的腺瘤检出率从 28.4% 掉到了 22.4%，绝对下降 6 个百分点。虽属观察性前后对比，基线也低于美国标准，但技能退化的方向不容轻视。</p>
+  </section>
+
+  <section class="chapter" id="ch06">
+    <div class="chapter-head">
+      <span class="ch-num">06</span>
+      <h2>反转与终局：三层稳态分工</h2>
+    </div>
+    <p>这里有最锋利的反转。以为会写提示词就不用碰细节，一定会退化成看不出好坏的语义盲人。</p>
+    <p>流畅的废话和真正的洞见，在字面上几乎长得一模一样。新时代真正稀缺的能力，不是把所有细节背下来，而是按需抽检细节的味觉与判断力。平时大胆放手让模型展开，但在关键接缝处，你必须有本事一刀捅进去，一眼看穿它是不是在胡说八道。</p>
+    <p>想透这一点，人与 AI 的终局关系就很清楚：既不是聊天工具，也不是全面取代，而是三层稳态分工。</p>
+    <p>第一层，外接前额叶：维持超长上下文，补全盲区，主动扮演反方挑你的刺。第二层，异步后台劳动力：在明确边界与工具授权内，扛下几十上百步的搜集、试错与产出。第三层，人类死守的三道闸门，永远不要让渡出去：定义什么值得做，裁决什么是好，为不可逆的结果承担责任。</p>
+  </section>
+
+  <section class="chapter" id="ch07">
+    <div class="chapter-head">
+      <span class="ch-num">07</span>
+      <h2>2027 年，哪三项指标能推翻这些判断？</h2>
+    </div>
+    <p>既然敢下暴论，就要敢把推翻自己的条件摊在桌面上。2027 年，你只盯三项硬指标就能验我的话。</p>
+    <p>第一，看多数中小软件公司能不能靠纯席位制稳守 75% 以上毛利和 110% 以上留存。能，我的入口表判断就错了一半。第二，看有没有哪家闭源模型拉开 18 个月以上不可蒸馏的推理代差，逼退支付和操作系统巨头。有，兜底为王就不成立。第三，看 2027 年财报季里，只买账号不改流程的公司，人均利润能不能跑赢重构验收链路的少数派。</p>
+    <p>三张表重排之后，人的分工可以归结为一句话：把执行交出去，把判断力练回来，把责任留给自己。</p>
+  </section>
+
+  <aside class="audit" aria-label="数据来源与研究局限">
+    <h2>数据来源与研究局限</h2>
+    <ul>
+      <li><strong>硬数据：</strong>BenchLM 2026-09 中位输入价 $0.95/MTok（166 模型）；Chartbeat 2026-03 小站两年引流 −60%；76 家美股年报警示 AI 搜索风险（2023 年 6 家）；2026-02 软件板块单日蒸发约 $3,000 亿 / 一年约 $2 万亿；StatCounter 2026-04 ChatGPT 网页引流 76.85%；Graphite 2026-09 月访问 613.5 亿次；MCP 官方 SDK 月下载 7 亿+（含 CI 重复拉取）、ChatGPT 工具调用 1–8 月 +98×；Gallup 直属跨度 8.2（2013）→ 12.1（2025）；Proofpoint 2026-12 明显 AI 钓鱼点击率 0.35%（均值 0.79%）；GitClear 称代码翻修率增 9 倍。</li>
+      <li><strong>预测与调研：</strong>IDC 预测 2028 年 70% 软件厂商告别纯席位制；Gartner 2025-06 预测 40%+ Agentic 项目 2027 年底前取消；BCG 2026（n=1,330）2.4× 增速与 2030 缩减 10%–15%；Microsoft WTI 2026 双向就绪 19%。</li>
+      <li><strong>研究局限：</strong>斯坦福 2026-08（ADP 至 2026-06）−19% 属早期描述性指标，非因果定论；微软+CMU（CHI 2025, n=319）属自报问卷；MIT Media Lab（2025-06）小样本高校写作，作者反对“变蠢/脑损伤”标题党；柳叶刀子刊（2025-10）波兰 4 中心观察前后对比（28.4% → 22.4%，P=0.009）。</li>
+      <li><strong>个人暴论：</strong>“80% 中间层公司慢死”“聊天框范式到头”“强 3% 赢不了终局”“外挂派最先倒下”及“三张表 / 语义盲人 / 三道闸门”，均属前瞻结构性判断，非统计数字。</li>
+    </ul>
+  </aside>
+</main>
+</body>
+</html>
