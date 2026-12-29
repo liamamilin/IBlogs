@@ -1,5 +1,8 @@
 project:
   type: website
+  resources:
+    - posts/ai-3e-3g/index.html
+  post-render: python3 index-html-posts.py
 
 website:
   description: "Lin"

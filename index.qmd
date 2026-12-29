@@ -1,7 +1,9 @@
 ---
 title: "Lin"
 listing:
-  contents: posts
+  contents:
+    - posts
+    - html-posts.yml
   feed: true
   sort: "date desc"
   type: default
