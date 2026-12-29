@@ -10,7 +10,16 @@
 <atom:link href="https://liamamilin.github.io/IBlogs/index.xml" rel="self" type="application/rss+xml"/>
 <description>Lin</description>
 <generator>quarto-1.9.38</generator>
-<lastBuildDate>Thu, 17 Sep 2026 16:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 16:00:00 GMT</lastBuildDate>
+<item>
+  <title>从硬盘到裁决者：AI 时代的 3E + 3G 知识范式</title>
+  <link>https://liamamilin.github.io/IBlogs/posts/ai-3e-3g/index.html</link>
+  <description>当大模型把“提取答案”的边际成本打到趋近于零，绝大多数人却陷入了一种新式平庸——他们以为掌握了提示词模板，实则只是在用更流畅的方式批量制造伪知识。真正需要重建的，不是话术，而是人的认知主权架构。</description>
+  <category>LLM</category>
+  <category>认知</category>
+  <guid>https://liamamilin.github.io/IBlogs/posts/ai-3e-3g/index.html</guid>
+  <pubDate>Mon, 28 Dec 2026 16:00:00 GMT</pubDate>
+</item>
 <item>
   <title>技术发展分层：从发现原理到搭建复杂世界</title>
   <dc:creator>Lin </dc:creator>
