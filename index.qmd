@@ -1,15 +1,21 @@
 ---
-title: "Lin"
+title: Lin
+lang: zh-CN
+page-layout: custom
+format:
+  html:
+    css: home.css
+    toc: false
+    anchor-sections: false
 listing:
   contents:
     - posts
     - html-posts.yml
   feed: true
   sort: "date desc"
-  type: default
-  categories: true
-  sort-ui: true
-  filter-ui: false
-page-layout: full
-title-block-banner: true
+  date-format: YYYY-MM-DD
+  template: _home.ejs.md
 ---
+
+::: {#listing}
+:::

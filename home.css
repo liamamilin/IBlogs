@@ -1,0 +1,192 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Noto+Sans+SC:wght@400;500&display=swap");
+
+:root {
+  color-scheme: light;
+  --paper: #f8f7f4;
+  --ink: #141413;
+  --muted: #67655f;
+  --rule: #d7d5ce;
+  --accent: #a83226;
+  --serif: "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --sans: "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #121211;
+    --ink: #ecebe6;
+    --muted: #b7b5ad;
+    --rule: #393834;
+    --accent: #f19789;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.75 var(--sans);
+}
+
+#quarto-content {
+  --side: clamp(20px, 4vw, 28px);
+  --top: clamp(28px, 6vw, 64px);
+  position: relative;
+  max-width: 680px;
+  margin: auto;
+  padding: var(--top) var(--side) 72px;
+}
+
+.tools, .meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+#title-block-header {
+  margin: 0 0 16px;
+}
+
+#title-block-header .quarto-title-meta {
+  display: none;
+}
+
+#title-block-header h1 {
+  font: 700 38px/1.2 Georgia, serif;
+  letter-spacing: -.05em;
+  margin: 0;
+}
+
+#title-block-header h1::after {
+  content: ".";
+  color: var(--accent);
+}
+
+.rss, .entry a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.rss {
+  position: absolute;
+  top: var(--top);
+  right: var(--side);
+  font: 14px/44px ui-monospace, monospace;
+  color: var(--muted);
+}
+
+.tools {
+  padding: 16px 0;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+}
+
+#quarto-search {
+  flex: 1;
+  min-width: 0;
+  max-width: 280px;
+}
+
+#quarto-search .aa-Form, #quarto-search .aa-DetachedSearchButton, .tools select {
+  min-height: 44px;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+#quarto-search .aa-DetachedSearchButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 0 12px;
+}
+
+#quarto-search .aa-DetachedSearchButtonPlaceholder {
+  display: block;
+  color: var(--muted);
+}
+
+.aa-DetachedOverlay, #quarto-search-results {
+  --aa-text-color-rgb: 20, 20, 19;
+  --aa-background-color-rgb: 255, 255, 255;
+  color-scheme: light;
+}
+
+.aa-DetachedCancelButton {
+  white-space: nowrap;
+}
+
+.tools select {
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+#quarto-search input {
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.entry {
+  border-bottom: 1px solid var(--rule);
+}
+
+.entry a {
+  display: block;
+  padding: 24px 0;
+}
+
+.meta {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.meta time {
+  font-family: ui-monospace, monospace;
+}
+
+.entry h2 {
+  margin: 7px 0 0;
+  padding: 0;
+  border: 0;
+  font: 600 clamp(20px, 3.6vw, 23px)/1.5 var(--serif);
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+.entry:first-child a {
+  padding: 32px 0;
+}
+
+.entry:first-child h2 {
+  font-size: clamp(26px, 5vw, 34px);
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.entry:first-child time, .entry a:hover h2, .rss:hover {
+  color: var(--accent);
+}
+
+.intro {
+  margin-top: 12px;
+  color: var(--muted);
+}
+
+.intro p {
+  margin: 0;
+}
+
+.home :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
